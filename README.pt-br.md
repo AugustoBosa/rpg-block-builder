@@ -23,10 +23,7 @@ Os dados medidos do produto original de referência (catálogo, índices e `spec
 
 ## Por onde começar
 
-1. `RETOMAR.md`: estado, decisões e próximo passo. **Leia primeiro.**
-2. `USO.md`: como rodar a web, gerar STL pela linha de comando e medir.
-3. `docs/MIGRACAO.md`: inventário de tudo que o gerador do Blender faz e o plano para levar cada parte à web.
-4. Referência: `docs/PROPS.md` (objetos externos), `docs/HD.md` e `docs/AMOSTRA_HD.md` (peças originais para medida).
+- `USO.md`: como rodar a web, gerar STL pela linha de comando e medir.
 
 ## Pastas e arquivos
 

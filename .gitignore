@@ -22,3 +22,18 @@ docs/HD.md
 # graphify: o grafo fica só local
 graphify-out/
 docs/MAPAS_REFERENCIA.md
+
+# interno (não publicar)
+CLAUDE.md
+DESIGN.md
+PRODUCT.md
+RETOMAR.md
+CHANGELOG.md
+.claude/
+.impeccable/
+.obsidian/
+graphify-out/
+docs/
+wiki/
+workflow/
+atalhos/

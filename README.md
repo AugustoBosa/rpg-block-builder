@@ -23,10 +23,7 @@ The measured data of the original reference product (catalog, indexes and `spec_
 
 ## Where to start (docs in Portuguese)
 
-1. `RETOMAR.md`: status, decisions and next step. **Read first.**
-2. `USO.md`: how to run the web tool, generate STL from the command line and measure.
-3. `docs/MIGRACAO.md`: inventory of everything the Blender generator does and the plan to bring each part to the web.
-4. Reference: `docs/PROPS.md` (external objects), `docs/HD.md` and `docs/AMOSTRA_HD.md` (original pieces for measurement).
+- `USO.md`: how to run the web tool, generate STL from the command line and measure.
 
 ## Folders and files
 
