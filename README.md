@@ -1,41 +1,35 @@
-# RPG Block Builder: 3D-printable dungeon terrain generator
+# RPG Block Builder: 3D-printable dungeon terrain
 [![en](https://img.shields.io/badge/lang-en-red.svg)](README.md) [![pt-br](https://img.shields.io/badge/lang-pt--br-green.svg)](README.pt-br.md)
 
-Free online generator of **tabletop RPG terrain and dungeon tiles** (D&D and similar), ready for **3D printing** as STL.
+Design dungeon blocks for your tabletop RPG and download them ready to 3D print.
 
-**Use it online:** https://augustobosa.github.io/rpg-block-builder/
+**▶ Open it:** https://augustobosa.github.io/rpg-block-builder/
 
-This project generates dungeon blocks for 3D printing (FDM). The blocks fit onto a cell grid. The tool runs **in the browser** (three.js) and writes STL files ready for the slicer. No Blender and no server needed. Interface in Brazilian Portuguese.
+![Screenshot of RPG Block Builder](docs/img/capa.png)
 
-The measured data of the original reference product (catalog, indexes and `spec_encaixe.json`) are not part of this repository. The Python measurement scripts and `gerar.py` expect those files and only run on the author's local copy.
+## Start in 30 seconds
 
-**License:** MIT (see `LICENSE`). The manifold-3d library used on the web is Apache-2.0, compatible with MIT.
+1. Open the site and choose the cell shape: square or hexagon.
+2. Set up the grid that holds the pieces.
+3. Build floors, walls, doors and roofs with a texture.
+4. Download the STL files and slice them.
 
-## Status (2026-11-23)
+## What you can do
 
-| Part | Status |
-|---|---|
-| Web tool (`web/`) | **Tab 1 · System:** cell shape (square with independent width and length, or hexagon) and parametric custom joint. **Tab 2 · Grids:** grid and step (level adapter) using the System measurements, with hole chamfer (free angle), locks (clip or male/female) and magnets (up to 4 per side). **Tab 3 · Blocks:** N × M cell floor with **15 textures** (floor and wall separate) and 13 themes; walls with doors and windows, corner with pillar, ramp and roof (shed, gable, hip or flat with parapet; removable or fused; hollow by default). 3D view with section, elevation, modes and dimensions; 2D drawings. Final STL in the browser, in a Web Worker |
-| Map editor (`web/mapa.html`) | 2D drawing (square or hex) of dungeon, tavern, cave etc., with walls, doors, windows, arches, columns, ramps, stairs, rooms and levels; 3D view (instant boxes, real pieces later); splits the map into pieces per room, deduplicates by rotation and exports the tileset as ZIP (unique STLs, grids, steps, manifest and assembly plan). 3 scales: Combat, City (houses, towers, trees, crenellated wall) and Kingdom (mountain, hill, volcano, water, markers; each hex is a loose piece). 5 ready-made templates |
-| Blender generator (`gerar.py`) | **Frozen.** Kept only as a reference for quality and texture recipes. The plugin (panel) was discontinued on 2026-11-06 |
-| Measurement tools (Python) | Active: check the web and Blender STLs |
-| Printing | Nothing printed yet |
+- Choose among 15 textures and 13 themes.
+- Draw a whole map in the map editor.
+- Export the set of pieces your map needs, in one ZIP.
+- Work in three scales: combat, city and kingdom.
+- See everything in 3D before printing.
 
-## Where to start (docs in Portuguese)
+Free. The site is in Portuguese.
 
-- `USO.md`: how to run the web tool, generate STL from the command line and measure.
+> **Warning:** Nothing has been printed yet: print one piece and test the fit before printing a set.
 
-## Folders and files
+## For developers
 
-| Path | What it is |
-|---|---|
-| `web/` | Online tool (Vite + TypeScript + three.js + meshoptimizer) |
-| `gerar.py` | Blender generator (frozen reference). `piloto_externos.py` uses its functions |
-| `validar.py`, `emenda.py`, `facetas.py`, `calibrar.py`, `medir_stl.py` | STL measurement |
-| `campo_textura.py` (Blender) and `web/campo.ts` | A texture field over a large area, to compare Blender and web |
-| `render_stl.py`, `folha.py` | Comparison images (the render uses Blender) |
-| `spec_encaixe.json` | Foot and grid measurements taken from the original pieces. **Testing only:** the product will have its own joint |
-| `piloto_externos.py` | External props pilot (Blender, outside the web) |
-| `indice_*.csv`, `hd_listagem.tsv`, `gerar_indice.py`, `AMOSTRA_HD_MANIFESTO.csv` | Index of the original HD pieces |
-| `catalogo/` | Pages from the original catalogs (visual reference) |
-| `saida/` | Generated output (not in git) |
+How to run, structure and internals: [docs/TECHNICAL.md](docs/TECHNICAL.md).
+
+## License
+
+[MIT](LICENSE). The manifold-3d library is Apache-2.0.
